@@ -28,18 +28,22 @@
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased font-conect">
+<body class="bg-slate-50 text-slate-900 antialiased font-conect text-lg">
+
+  <a href="#inicio" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-brand-primary focus:px-4 focus:py-3 focus:text-base focus:font-semibold focus:text-white focus:outline-none focus:ring-4 focus:ring-brand-accent">
+    Saltar al contenido principal
+  </a>
 
   <!-- Navbar -->
   <header class="bg-white border-b border-slate-200">
-    <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="#" class="text-xl font-bold text-brand-primary">MiProyecto</a>
-      <ul class="hidden sm:flex gap-6 text-sm font-medium text-slate-700">
-        <li><a href="#inicio" class="hover:text-brand-primary transition">Inicio</a></li>
-        <li><a href="#servicios" class="hover:text-brand-primary transition">Servicios</a></li>
-        <li><a href="#contacto" class="hover:text-brand-primary transition">Contacto</a></li>
+    <nav aria-label="Navegación principal" class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="rounded-lg text-3xl font-bold text-brand-primary focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-accent">MiProyecto</a>
+      <ul class="hidden sm:flex gap-6 text-lg font-medium text-slate-700">
+        <li><a href="#inicio" class="rounded-lg py-2 hover:text-brand-primary focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-accent transition">Inicio</a></li>
+        <li><a href="#servicios" class="rounded-lg py-2 hover:text-brand-primary focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-accent transition">Servicios</a></li>
+        <li><a href="#contacto" class="rounded-lg py-2 hover:text-brand-primary focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-accent transition">Contacto</a></li>
       </ul>
-      <a href="#contacto" class="bg-brand-primary text-white text-sm font-semibold px-4 py-2 rounded-lg hover:opacity-90 transition">
+      <a href="#contacto" class="rounded-lg bg-brand-primary px-5 py-3 text-lg font-semibold text-white hover:opacity-90 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-accent transition">
         Empezar
       </a>
     </nav>
@@ -51,20 +55,16 @@
       
       <!-- Text Content -->
       <div class="space-y-6">
-        <span class="inline-block bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-          Deploy con GitHub Pages
-        </span>
+
         <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
-          De Figma a un sitio real en minutos.
+          Ejemplo Proyecto.
         </h1>
-        <p class="text-base md:text-lg text-slate-600 leading-relaxed">
-          Este es un ejemplo base usando Tailwind CSS v4 vía CDN, tipografía local, contraste accesible, espaciado en múltiplos de 4px/8px y rutas relativas para tus imágenes.
-        </p>
+
         <div class="flex flex-wrap gap-4 pt-2">
-          <a href="#" class="bg-brand-primary text-white font-semibold px-6 py-3 rounded-xl hover:opacity-90 transition">
+          <a href="#" class="rounded-xl bg-brand-primary px-6 py-3 text-lg font-semibold text-white hover:opacity-90 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-accent transition">
             Explorar ahora
           </a>
-          <a href="#" class="bg-white text-slate-900 border border-slate-300 font-semibold px-6 py-3 rounded-xl hover:bg-slate-100 transition">
+          <a href="#" class="rounded-xl border border-slate-300 bg-white px-6 py-3 text-lg font-semibold text-slate-900 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-accent transition">
             Ver más
           </a>
         </div>
@@ -72,9 +72,9 @@
 
       <!-- Local Asset Image -->
       <div class="rounded-2xl overflow-hidden shadow-lg bg-slate-200 aspect-4/3 flex items-center justify-center">
-        <img 
-          src="./assets/hero-example.png" 
-          alt="Imagen principal del proyecto" 
+      <img
+          src="./assets/hero-example.jpeg"
+          alt="Imagen principal del proyecto"
           class="w-full h-full object-cover"
         />
       </div>
@@ -84,10 +84,21 @@
 
   <!-- Footer -->
   <footer class="border-t border-slate-200 bg-white mt-12">
-    <div class="max-w-5xl mx-auto px-6 py-8 text-center text-sm text-slate-600">
+    <div class="max-w-5xl mx-auto px-6 py-8 text-center text-lg text-slate-600">
       © 2026 MiProyecto. Desplegado en GitHub Pages.
     </div>
   </footer>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 
 </body>
 </html>
