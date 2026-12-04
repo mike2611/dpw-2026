@@ -5,6 +5,7 @@ Repositorio de ejemplo.
 ## Página en vivo
 
 **[Ver sitio desplegado aquí](https://mike2611.github.io/dpw-2026/)**
+https://mike2611.github.io/dpw-2026/
 
 ---
 
